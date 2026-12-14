@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chá de Fraldas do Kalil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cloud-container">
+        <!-- Cegonha animada via CSS -->
+        <div class="cloud"><img src="pngwing.com.png" alt="Cegonha"></div>
+    </div>
+
+    <header>
+        <h1>Bem-vindo ao Mundo do Kalil!</h1>
+        <p class="subtitle">Chá de Fraldas Virtual — Papai Julio Cesar & Kalil</p>
+        <div class="parents-photos">
+            <div class="photo-frame">
+                <img src="julio.jpg" alt="Julio Cesar">
+                <p>Papai Julio Cesar</p>
+            </div>
+            <div class="photo-frame">
+                <img src="kalil.jpg" alt="Kalil">
+                <p>Kalil</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="counter-section">
+            <h2>Escolha um tamanho de fralda para presentear o Kalil:</h2>
+            <div class="options">
+                <div class="card" id="card-p">
+                    <h3>Tamanho P</h3>
+                    <p>Restam: <span id="count-p">5</span></p>
+                    <button onclick="donate('p')">Doar P</button>
+                </div>
+                <div class="card" id="card-m">
+                    <h3>Tamanho M</h3>
+                    <p>Restam: <span id="count-m">10</span></p>
+                    <button onclick="donate('m')">Doar M</button>
+                </div>
+                <div class="card" id="card-g">
+                    <h3>Tamanho G</h3>
+                    <p>Restam: <span id="count-g">10</span></p>
+                    <button onclick="donate('g')">Doar G</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
