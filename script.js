@@ -5,13 +5,13 @@ import { getDatabase, ref, runTransaction, onValue }
 
 // COLE AQUI AS SUAS NOVAS CONFIGURAÇÕES DO FIREBASE (JULIO CESAR & KALIL)
 const firebaseConfig = {
-    apiKey: "SUA_API_KEY_AQUI",
-    authDomain: "SEU_PROJETO.firebaseapp.com",
-    databaseURL: "https://SEU_PROJETO-default-rtdb.firebaseio.com",
-    projectId: "SEU_PROJETO",
-    storageBucket: "SEU_PROJETO.firebasestorage.app",
-    messagingSenderId: "SEU_SENDER_ID",
-    appId: "SEU_APP_ID"
+    apiKey: "AIzaSyD3zsuv18c1ZJzsc9vp7lmEvQ6kcHbTWnU",
+    authDomain: "bem-vindo-kalil.firebaseapp.com",
+    databaseURL: "https://bem-vindo-kalil-default-rtdb.firebaseio.com",
+    projectId: "bem-vindo-kalil",
+    storageBucket: "bem-vindo-kalil.firebasestorage.app",
+    messagingSenderId: "748883407643",
+    appId: "1:748883407643:web:e8b83c6b704c3e398699be"
 };
 
 // Inicializando o Firebase
