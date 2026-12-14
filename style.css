@@ -1,0 +1,101 @@
+body {
+    background-color: #e0f2ff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a4a4a;
+    text-align: center;
+    overflow-x: hidden;
+    margin: 0;
+    padding-top: 60px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #5c7cfa;
+    font-weight: 600;
+    margin-top: -10px;
+}
+
+.parents-photos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.photo-frame img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+
+.photo-frame p {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 200px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.card:hover:not(.disabled) {
+    transform: translateY(-5px);
+}
+
+.card.disabled {
+    background: #d1d1d1;
+    opacity: 0.6;
+}
+
+.card.disabled button {
+    display: none;
+}
+
+button {
+    background: #8ecae6;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #6fb8db;
+}
+
+/* Animação da Cegonha */
+.cloud {
+    position: absolute;
+    top: 10px;    
+    transform: scaleX(-1);
+    animation: moveClouds 20s linear infinite;
+    pointer-events: none;
+}
+
+.cloud img {
+    width: 100px;
+}
+
+@keyframes moveClouds {
+    from { left: -200px; }
+    to { left: 100%; }
+}
